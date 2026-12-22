@@ -1,6 +1,0 @@
-Taruh template di folder ini dengan nama:
-play.png, kembali.png, profil.png, signin.png,
-tombol_signin.png, read_earn.png, daily_set.png,
-akun_mulai.png, home.png, rewards.png
-
-Potong dari layar.png (resolusi 1080x2432).
